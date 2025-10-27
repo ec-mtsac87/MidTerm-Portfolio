@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Rampart+One&display=swap');
+    
+
+html {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+    margin: 0 auto;
+    display: flex;
+    font-family: "Open Sans";
+}
+
+body {
+    width: 50%;
+    min-height: 100vh;
+    background-color: rgb(255, 255, 255);
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+
+a {
+    color: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+img {
+    display: block;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    height: 120px;
+    width: 100%;
+}
+
+.navtop {
+    display: flex;
+    align-items: center;
+    justify-content: start;    
+    height: 40%;
+    width: 100%;
+    padding: 25px;
+    background-color: rgb(237, 237, 237);
+    box-sizing: border-box;
+    font-size: 13px;
+}
+
+
+.navlinks {
+    font-weight: 400;
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.navbottom {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;    
+    padding: 10px 20px;
+    height: 60%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logodiv {
+    aspect-ratio: 25 / 12;
+    width: 50px;
+}
+
+main {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+/*    < < < F O O T E R > > >    */
+
+
+footer {
+    color: white;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.topfooter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    color: inherit;
+    box-sizing: border-box;
+    padding: 25px 50px;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.location a {
+    text-decoration: none;
+}
+
+.midfooter {
+    color: inherit; 
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    border-bottom: 1px solid rgb(202, 202, 202);
+}
+
+.midfooter a {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: inherit;
+    gap: 10px;
+    font-weight: 700;
+    box-sizing: border-box;
+    margin: 35px 20px;
+}
+
+.bottomfooter {
+    color: inherit;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    box-sizing: border-box;
+    padding: 20px 0 40px 0 ;
+    gap: 20px;
+}
+
+.social-media-links a {
+    text-decoration: none;
+}
+
+.icons-div, .social-media-links {
+    display: flex;
+}
+
+.icons img {
+    display: block;
+    box-sizing: border-box;  
+}
+
+.icons {
+    max-width: 35px;
+    max-height: 35px;
+}
+
+.icon1 {
+    width: 20px;
+}
+
+.icon3 {
+    width: 15px;
+}
+
+.rows {
+    color: black;
+    font-size: 13px;
+    display: flex;
+    gap: 10px;
+}
+
+.row1 {
+    flex-direction: column;
+}
+
+.rows p a {
+    text-decoration: none;
+}
+
+.row4 p a { 
+    text-decoration: underline;
+}
+    </style>
+
+
+</head>
+<body>
+
+    <nav>
+        <div class="navtop">
+            <p>
+                Your favorites in one place
+            </p> 
+        </div>
+        <div class="navbottom">
+            <a class="logodiv" href="https://www.newbalance.com/">
+                <img src="https://ci3.googleusercontent.com/meips/ADKq_NYrCzkFWFMN2zBxTrdogcaBwHGyV3Qs0Vw750Q7c44QfPDNSO3gitNwhgW5tAHSPC0H42rxbct5ks1VAMVEHvMCKWAfEED6qs-D0bJ6-VNJSGkaec5Qhb3l=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_153407.png" alt="">
+            </a>
+            <a class="navlinks" href="https://www.newbalance.com/men/">Men</a>
+            <a class="navlinks" href="https://www.newbalance.com/women/">Women</a>
+            <a class="navlinks" href="https://www.newbalance.com/kids/">Kids</a>
+        </div>
+    </nav>
+
+    <main>
+        <a class="model" href="https://www.newbalance.com/best-sellers/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NbG6LCkMBMbYvjWtiig9xxzB7urzzZhlzw53u_P6Ns2QHHDDv7aRVBopm2wBoUZV_h5Q2zOQUOZjtnZw8Lm2BLMbtHF41Rr1TS7ltGBrWZXsSpRknVcaYgPEw=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1250596.jpg" alt="">
+        </a>
+        <a class="bestseller" href="https://www.newbalance.com/best-sellers/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NZBSRdrduWADIwEAlS8RfdskDeG57-P0OEE_JuDh5MVHXCDPxOMSniKtbJko1eklfdDVln4cbV8ec7YLaCQ4ly-G2UpiXXB-UeAXO3D-czi0xO4McaugkBRFQ=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1210542.jpg" alt="">
+        </a>
+        <a class="shoe" href="https://www.newbalance.com/pd/530/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NaZ5if9mHRVsLWkNJKolp0Nltnk68g01KHUrZvhyDtx1e4x6GewDnc_Y0ioE-3XB_jmBF3gMlxQD6ciOTlHtgALf8m-jY13WBhpGiB5ArnbV7NjhOBbVgh0wQ=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1249746.jpg" alt="">
+        </a>
+        <a class="shoetitle" href="https://www.newbalance.com/pd/530/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NZnNbkX-lPnCiDFCNawPVE_Edo3C-XMN2k7XU8UHAqprSiKh1LDmXlMJ5e4ydrUpKve1gLn9GBHc772uFmBnCX-qbkgejxZCbfOVweHZqC7Qi1tGlwN6_zl_Q=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1250590.jpg" alt="">
+        </a>
+        <a class="shoe" href="https://www.newbalance.com/pd/9060/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NZXNV19Ot0wC8jOKOFz08DTej1EDrW2fyGx3kU_iObNuz8rukSYfTqcGRFbn6UXiIiLCM-s9HlMSXwcvVoCrI6Hb2znZV8bSYkvmzHUls0ifvgnBPRgmK3JUA=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1249744.jpg" alt="">
+        </a>
+        <a class="shoetitle" href="https://www.newbalance.com/pd/9060/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NbX0ZTb_5ShXlnq1ymY_WU5Ws9PGhneEmomv3HWQk75V7bi-z8P7vQ0dQQmD7SSlN-6HyUxdDZibu5-lTmwOHn9v9LkcmM0k6KQL2v11MhOtcalqRfGc9RGHQ=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1250592.jpg" alt="">
+        </a>
+        <a class="shoe" href="https://www.newbalance.com/574/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_NYiK0Xqw7-UwfdnDoB74V78eaNI0mDMarSfMXOGiF8zmgtQ3BpTfn4i9rZh0E79QHkKECNTnNGbuqaO2JwcJsBXw5Fzoh0GOoLeI8jNRZXlMvaeCJJ80w9Ukw=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1249933.jpg" alt="">
+        </a>
+        <a class="shoetitle" href="https://www.newbalance.com/574/">
+            <img src="https://ci3.googleusercontent.com/meips/ADKq_Na_59u9Uy_vKYHMiPNGAkx6vOXhyLljNA9fwfcOIU5X_WrBLO_ujK8sCKuqS8clNjGMo5_40awSLuzX2PkKefLuQ06duTDkt-gEp3A2cH3DhzKaOYw09AYClg=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/md_1250591.jpg" alt="">
+        </a>
+
+    </main>
+
+    <footer>
+
+        <div class="topfooter">
+            <p>
+                Log in or create an account
+            </p>
+            <div class="location">
+                <a class="icons icon1" href="https://www.newbalance.com/stores/">
+                    <img src="https://ci3.googleusercontent.com/meips/ADKq_NY0UVFP8H2lx4aF9YMj5XrXHd15MeUIi6G_ewT9a4bbAC_E7ro2I1hJeifu-6P2hrtdD_gz510NNHq34PMvSEQbwIfcs6bnZeA73Q5CGDJDc9g3p78ID0O-K5DdaUYzoYNR6XqEjsi7YrhpAIdyVZXML4tOyzBuvW5OsFF8OiRn=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/NBUS/myNB_Welcome/UpdatedImages/ShippingIcons_06.png" alt="">
+                </a>
+                <a href="https://www.newbalance.com/stores/"> 
+                    <b>
+                        Find Store 
+                    </b>
+                </a>
+            </div>
+        </div>
+
+        <div class="midfooter">
+
+            <div class="social-media-links">
+                <a href="">Running</a>
+                <a href="">Walking</a>
+                <a href="">Lifestyle</a>
+            </div>
+            
+            <div class="icons-div">
+                <a class="icons icon2" href="https://www.instagram.com/newbalance/?sc_src=email_6569978&sc_lid=528240377&sc_uid=DI4m2IdhR4&sc_llid=527814&sc_eh=6930549284e8e64d1&utm_source=email&utm_medium=emarsys&utm_campaign=db_nbus_010924_Best_Sellers_Restock&ECID=db_nbus_010924_Best_Sellers_Restock">
+                    <img src="https://ci3.googleusercontent.com/meips/ADKq_NaBMNxn-R5O8WZKA1pkeZZmI0mcGrhhg61epjDbr1JQwup59grNAdz1iL_vi3fjiGqbxGicpz7x7s1_6zQd_XLd4B3-Igw154j9Mm_X59TOxydG7vsFjb_WiK19TGlu5cpbeqbGdA17ZaouJY3G=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/NBUS/transactional/IG_blk_new2.png" alt="">
+                </a>
+                <a class="icons icon3" href="https://www.facebook.com/Newbalance?sc_src=email_6569978&sc_lid=528240379&sc_uid=DI4m2IdhR4&sc_llid=527814&sc_eh=6930549284e8e64d1&utm_source=email&utm_medium=emarsys&utm_campaign=db_nbus_010924_Best_Sellers_Restock&ECID=db_nbus_010924_Best_Sellers_Restock">
+                    <img src="https://ci3.googleusercontent.com/meips/ADKq_NbjidH7UBRcfEQy0PWtVjHWOgwJIQckEZcJaHD1DzCyPe9jmkYjfJnykUtsn2EpBuDoiNurz8fWheuPF74IGgCRGdYK1FPPKS58oDnJITvQg0iilGt0A1POyf52ExW6xEEHOBKaPZ2bUUjSvKNM=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/NBUS/transactional/FB_blk_new2.png" alt="">
+                </a>
+                <a class="icons icon4" href="https://twitter.com/NewBalance?sc_src=email_6569978&sc_lid=528240381&sc_uid=DI4m2IdhR4&sc_llid=527814&sc_eh=6930549284e8e64d1&utm_source=email&utm_medium=emarsys&utm_campaign=db_nbus_010924_Best_Sellers_Restock&ECID=db_nbus_010924_Best_Sellers_Restock">
+                    <img src="https://ci3.googleusercontent.com/meips/ADKq_NZJE3v2WriyQxIT23dOkDc3LrB_wGctwAYiVNMFiLNenbZQUmoINrbC-Fgxlhbn_PhuGFkTsEfMve_3v4dSReZEkws-YhTj3jts9I5gI6D5t907SJ6Gvlm60kXZt-pKmQgUWoJ9AnzJOOpdgM2YKjLJwjzW2SRt=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/NBUS/transactional/Twitter_blk_new_logo.png" alt="">
+                </a>          
+                <a class="icons icon5" href="https://www.tiktok.com/@newbalance?sc_src=email_6569978&sc_lid=528240383&sc_uid=DI4m2IdhR4&sc_llid=527814&sc_eh=6930549284e8e64d1&utm_source=email&utm_medium=emarsys&utm_campaign=db_nbus_010924_Best_Sellers_Restock&ECID=db_nbus_010924_Best_Sellers_Restock">
+                    <img src="https://ci3.googleusercontent.com/meips/ADKq_NZYn7RmvE6YygZOXqRZfZTdgC4Gg96l5pTNcIfhnmNCfxXbvbeqwyuRP6vMubk9wE3tOdTJWBQTZTvc_j6GeylRLNPrLJAtj4tB8Q4LVjFoJIV4A2AmgFIOD2diO7bif3Dix1F1hSvPiYXJP-UtQ-ZQRVvq-74=s0-d-e1-ft#https://link.email.newbalance.com/custloads/818512772/NBUS/transactional/TikTok_blk_new_logo.png" alt="">
+                </a>                                
+            </div>
+
+        </div>
+
+        <div class="bottomfooter">
+            <div class=" rows row1">
+                <p>Got this from a friend?
+                    <br>
+                    <a href="https://www.newbalance.com/login/?action=register&sc_src=email_6569978&sc_lid=528240385&sc_uid=DI4m2IdhR4&sc_llid=527814&sc_eh=6930549284e8e64d1&utm_source=email&utm_medium=emarsys&utm_campaign=db_nbus_010924_Best_Sellers_Restock&ECID=db_nbus_010924_Best_Sellers_Restock">
+                        <b>
+                            Sign up for New Balance emails
+                        </b> 
+                    </a>
+                </p>
+            </div>
+            <div class=" rows row2">
+                <p>View in Browser</p>
+                <p>Unsubscribe</p>
+                <p>Privacy Policy</p>
+                <p>Terms & Conditions</p>
+                <p>Help</p>
+            </div>
+            <div class=" rows row3">
+                <p>© 2024, New Balance 100 Guest St. Boston, MA 02135</p>
+            </div>
+            <div class="rows row4">
+                <p>This e-mail is sent from an account we use for sending messages only. So if you need to contact us, 
+                    don’t reply to this e-mail – we won’t get your response. Instead, use this 
+                    <a href="https://www.newbalance.com/customerservice/?sc_src=email_6569978&sc_lid=528240393&sc_uid=DI4m2IdhR4&sc_llid=527814&sc_eh=6930549284e8e64d1&utm_source=email&utm_medium=emarsys&utm_campaign=db_nbus_010924_Best_Sellers_Restock&ECID=db_nbus_010924_Best_Sellers_Restock">
+                        web form/FAQ page.
+                    </a>
+                </p>
+            </div>
+        </div>
+
+    </footer>
+</body>
+</html>
